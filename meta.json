@@ -9,7 +9,7 @@
     }
   ],
   "visibility": "private",
-  "url": "",
+   "url": "https://github.com/anneyfresh/palletizer-102",
     "description": "An autonomous palletizing service that picks up boxes and stacks them on pallets.",
   "markdown_link": "README.md",
   "entrypoint": "dist/main",
